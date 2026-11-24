@@ -34,4 +34,4 @@ Engenheiro da Computação e Desenvolvedor de Software. Construo aplicações de
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" height="40" width="40"/>
 </p>
 
-<p align="center"><img src="./assets/github-stats.svg?v=9fa3954d6f" alt="GitHub Stats de MURILOBRAZ" width="760"/></p>
+<p align="center"><img src="./assets/github-stats.svg?v=d227b37f64" alt="GitHub Stats de MURILOBRAZ" width="760"/></p>
